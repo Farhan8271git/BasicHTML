@@ -1,0 +1,41 @@
+<html>
+    <head>
+        <title>INPUT RANGE TASK</title>
+    </head>
+
+    <body>
+        <h1>INPUT RANGE TASK</h1>
+
+        <form>
+            <label for="range1">1. Basic Slider(0 to 100):</label><br>
+            <input type="number" id="range1" name="range1" min="0" max="100"><br><br>
+
+
+            <label for="range2">2.Prefilled Values (50%)</label><br>
+            <input type="number" id="range2" name="range2" min="0" max="100" value="50"><br><br>
+
+            <label for="range3">3.Step size = 10 (e.g, 10%, 20%, 30%,......)</label><br>
+            <input type="number" id="range3" name="range3"  min="0" max="100" step="10"><br><br>
+
+
+            <label for="range4">4.Required Completion %:</label><br>
+            <input type="number" id="range4" name="range4" min="0" max="100" required><br><br>
+
+            <label for="range5">5. Read-Only Completion %: (step = 0.5)</label>
+            <input type="number" id="range5" name="range5" value="60" readonly><br><br>
+
+            <label for="range6">6.Disabled Slider (80%)</label>
+            <input type="number" id="range6" name="range6" value="80" disabled><br><br>
+
+
+            <br>
+
+            <input type="submit" value="Submit">
+            <br>
+            <input type="reset" value="clear">
+            <br>
+
+            
+        </form>
+    </body>
+</html>

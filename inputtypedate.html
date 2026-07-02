@@ -1,0 +1,45 @@
+<html>
+    <head>
+        <title> Input Form</title>
+    </head>
+
+
+
+    <body>
+        <h1>Date of Birth Input Example</h1>
+
+        <form>
+            <label for="dob1">1.Basic DOB input </label>
+            <input type="date" id="dob1" name="dob1"><br>
+            <br>
+            <br>
+            <label for="dob2">2.DOB with Age Restriction (18-40 yrs)</label><br>
+            <input type="date" id="dob2" name="dob2"
+            min="1985-01-01" max="2007-12-31"><br>
+
+            <label for="dob3">3. DOB with default value</label><br>
+            <input type="date" id="dob3" name="dob3" value="2000-01-01"><br>
+
+            <label for="dob4"> 4. Required field (Mandotory filed)
+            </label><br>
+            <input type="date" id="dob4" name="dob4" required><br><br>
+
+            <label for="dob5">5.Read-only DOB(view-only)</label><br>
+            <input type="date" id="dob5" name="dob5" value="2005-07-07" readonly><br>
+
+            <label for="dob6">6.Disabled DOB (not-editable)</label><br>
+            <input type="date" id="dob6" name="dob6" value="2005-07-07" disabled> 
+
+            <br>
+            <input type="submit" value="Submit Form"><br>
+            <input type="reset" value="Clear Form"><br>
+
+            <br>
+            &copy; All rights reserved
+
+
+        </form>
+    </body>
+
+
+</html>

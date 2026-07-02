@@ -1,0 +1,39 @@
+<html>
+    <head>
+        <title>MONTHLY PLANNER</title>
+    </head>
+
+    <body>
+        <h1>MONTHLY TASK PLANNER</h1>
+
+        <form>
+            <label for="month1">1. Select Any month:</label><br>
+            <input type="month" id="month1" name="month1"><br>
+
+
+            <label for="month2">2.pre-filled (e.g, 2026 month 14)</label><br>
+            <input type="month" id="month2" name="month2" value="2025-11"><br>
+
+            <label for="month3">3.month Between 2025-M01 and 2026-M6</label><br>
+            <input type="month" id="month3" name="month3" min="2025-01" max="2026-12"><br>
+
+
+            <label for="month4">4.Required month filed</label><br>
+            <input type="month" id="month4" name="month4" required><br>
+
+            <label for="month5">5. Read-Only month</label>
+            <input type="month" id="month5" name="month5" value="2026-10" readonly><br>
+
+            <label for="month6">6.Disabled Work Field</label>
+            <input type="month" id="month6" name="month5" value="2026-04" disabled><br>
+            <br>
+
+            <input type="submit" value="Submit">
+            <br>
+            <input type="reset" value="clear">
+            <br>
+
+            
+        </form>
+    </body>
+</html>

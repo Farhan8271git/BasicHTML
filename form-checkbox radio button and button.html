@@ -1,0 +1,33 @@
+<html>
+    <head>
+        <title>HTML Form Elements</title>
+    </head>
+    <body>
+        <form>
+            <br>
+            <br>
+            <p><b>Select the course</b> you are intrested in.</p>
+            <p>Name attribute is used to create a group of radio buttons.</p>
+            <p>The radio with the same name will be considerd as members of the group.</p>
+            <p> Value attribute is used to set the radio button</p>
+            <input type="radio" id="GUI" name="TechnologyName" value="GUI">
+            <label for="GUI"><b>Graphical User Interface</b></label><br>
+            <br>
+            <br>
+
+            <input type="checkbox" id="Course" name="Course" value="C">
+            <label for="Course"><b>C language</b></label>
+
+            <br>
+            <br>
+
+            <input type="button" value="Proceed" id="proceedButton" onclick="alert ('check one more time')"/>
+            <input type="button" value="Cancel" id="cancelButton" onclick="alert ('think again ')"/> 
+        </form>
+
+        <form>
+            <label for="favcolor">Select your favourite color</label>
+            <input type="color" id="favcolor" value="#ff0000">
+        </form>
+    </body>
+</html>

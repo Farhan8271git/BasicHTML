@@ -1,0 +1,36 @@
+/* Selector Example*/
+/* Universal Example */
+
+*{
+    color:red;
+}
+
+
+/*body{
+    color: black;
+}*/
+
+
+/*Element Selector*/
+
+p {
+    color: rgb(196, 27, 182);
+    background-color: rgb(255, 255, 0);
+}
+
+
+div {
+    color: green;
+}
+
+
+span {
+    color: rgb(38, 0, 255);
+}
+
+/* Classs Selector */
+
+.red{
+
+    color: red; 
+}

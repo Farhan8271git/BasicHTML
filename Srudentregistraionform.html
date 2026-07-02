@@ -1,0 +1,58 @@
+<html>
+    <head>
+        <title>Student Registration Form</title>
+    </head>
+
+    <body>
+        <h1>Student Registration Form</h1>
+
+        <form>
+
+            <label for="fullName"> Full Name:-</label><br>
+            <input type="text" id="fullName" name="fullName" placeholder="e.g, Farhan Nur" required><br><br>
+
+            <label for="email">Email Address:- </label><br>
+            <input type="email" id="email" name="email" placeholder="farhan@example.com" required><br><br>
+            <br>
+
+            <label for="phone">Mobile Number:- </label><br>
+            <input type="tel" pattern="\+91-[0-9]{10}" name="phone" id="phone" placeholder="+91 9876543210" required><br><br>
+
+
+            <label for="Gender"> Gender:- </label>
+            <select name="gender" id="role" required>
+                <option value="gender">Male</option>
+                <option value="female">Female</option>
+                <option value="other">Other</option>
+            </select><br> <br>
+
+
+            <label for="selectCourse">Select Course:- </label><br>
+            <select id="course" name="course" required>
+                <option value="">--Choose an option--</option>
+                <option value="Java Full Stack">Java Full Stack</option>
+                <option value="Full Stack Web Development">Full Stack Web Development</option>
+                <option value="Python with Project">Python with project</option>
+                <option value="MERN with project">MERN with project</option>
+                <option value="C,C++ With project">C, C++ with project</option>
+            </select><br><br>
+
+            <label for="Prefferred Batch Timing">Prefferred Batch Timing:</label>
+            <select name="Timing" id="Timing">
+            <option value="">--Please choose an option--</option>
+            <option value="weekend morning">Weekend Morning</option>
+            <option value="weekend evening">Weekend Evening</option>
+            </select><br><br>
+
+            <textarea name="Any Comments or Questions" id="Any Comments or Questions" placeholder=" Write here......" cols="50" rows="10"></textarea><br>
+            <br>
+            <br>
+
+            <input type="submit" value="submit">
+        
+            <input type="reset" value="clear"><br>
+
+        </form>
+    </body>
+
+</html>
